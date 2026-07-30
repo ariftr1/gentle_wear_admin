@@ -1,0 +1,23 @@
+name: gentle_wear_admin
+description: "GentleWear Admin Panel — Flutter Web"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.3
+  supabase_flutter: ^2.16.0
+  google_fonts: ^8.2.0
+  file_picker: ^8.0.0+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
